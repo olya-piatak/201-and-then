@@ -1,5 +1,7 @@
 # 201-and-then
 
+[![ci](https://github.com/olya-piatak/201-and-then/actions/workflows/ci.yml/badge.svg)](https://github.com/olya-piatak/201-and-then/actions/workflows/ci.yml)
+
 Java tests for what a service does after it has already said yes: the row it
 stored, the event it published and the consumer that reacts to that event,
 possibly twice, possibly at the same time.
